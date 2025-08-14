@@ -1,0 +1,106 @@
+<%@page contentType="text/html" %>
+<%@page pageEncoding="utf-8" %>
+<%@ page import="java.sql.*" %>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes to u</title>
+    <link rel="stylesheet" href="../assets/css/contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+    <link rel="icon" href="../assets/image/icon.PNG" type="icon">
+</head>
+
+<body>
+    <div class="run">
+        <marquee direction="left" height="30" scrollamount="10">Clothes to U - make clothes to close to you</marquee>
+    </div>
+    <div class="list">
+        <div class="l">
+            <div class="ctu">
+                <a href="index.jsp"><img src="../assets/image/clothes to u.PNG"></a>
+            </div>
+            <div class="nav-title">
+                <!-- 加上連結 -->
+                <ul class="nav-name">
+                    <li class="name"><a href="us.jsp">關於我們</a></li>
+                    <li class="name"><a href="member.jsp">會員資訊</a>
+                    </li>
+                    <li class="name"><a href="#">所有商品</a>
+                        <ul class="subname">
+                            <li><a href="all.jsp">所有商品</a></li>
+                            <li><a href="tops.jsp">上衣類</a></li>
+                            <li><a href="bottom.jsp">下身類</a></li>
+                            <li><a href="acc.jsp">配件類</a></li>
+                        </ul>
+                    </li>
+                    <li class="name"><a href="contact.jsp">聯絡我們</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="r">
+            <div class="iconall">
+                <a href="register.jsp"><img src="../assets/image/person.png" class="icon"></a>
+                <a href="shopping.jsp"><img src="../assets/image/car.png" class="icon"></a>
+                <!--<a href="#"><img src="../assets/image/list.png" class="icon"></a>-->
+                <a href="#"><img src="../assets/image/serach.png" class="icon"></a>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+    <br>
+
+    <div class="title1">
+        <div class="icon1">
+            <img src="../assets/image/contact.png" class="img">
+        </div>
+        <div class="text_title">
+            <p>聯絡我們</p>
+            <p>Contact us</p>
+        </div>
+    </div>
+
+    <div class="mappp">
+
+        <div class="mapp">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.2670371746076!2d121.24136351492882!3d24.957027684008438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346822143c046009%3A0x63e3ef21e3beebac!2z6LOH6KiK566h55CG5a2457O7!5e0!3m2!1szh-TW!2stw!4v1671475232847!5m2!1szh-TW!2stw"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map"></iframe>
+        </div>
+        <div class="gap"></div>
+        <div class="concact_us">
+            <h2>CONTACT</h2>
+            <div class="wrap-contact">
+                <form action>
+                    <input type="text" name placeholder="NAME"><br>
+                    <input type="text" name placeholder="PHONE"><br>
+                    <input type="text" name placeholder="EMAIL"><br>
+                    <textarea class="content" id="content" name placeholder="LEAVE A COMMENT"></textarea>
+                    <button type="submit">送出</button>
+                </form>
+            </div>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+
+    <footer>
+        <div class="last_title">
+            <p>Clothes to U</p>
+        </div>
+        <hr>
+        <div class="last">
+            <a href="us.jsp">關於我們</a>
+            <a href="all.jsp">所有商品</a>
+            <a href="contact.jsp">聯絡我們</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

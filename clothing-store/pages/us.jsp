@@ -1,0 +1,210 @@
+<%@page contentType="text/html" %>
+<%@page pageEncoding="utf-8" %>
+<%@ page import="java.sql.*" %>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes to u</title>
+    <link rel="stylesheet" href="../assets/css/us.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="../assets/image/icon.PNG" type="icon">
+
+</head>
+
+<body>
+    <div class="run">
+        <marquee direction="left" height="30" scrollamount="10">Clothes to U - make clothes to close to you</marquee>
+    </div>
+    <div class="list">
+        <div class="l">
+            <div class="ctu">
+                <a href="index.jsp"><img src="../assets/image/clothes to u.PNG"></a>
+            </div>
+            <div class="nav-title">
+                <!-- 加上連結 -->
+                <ul class="nav-name">
+                    <li class="name"><a href="us.jsp">關於我們</a></li>
+                    <li class="name"><a href="member.jsp">會員資訊</a>
+                    </li>
+                    <li class="name"><a href="#">所有商品</a>
+                        <ul class="subname">
+                            <li><a href="all.jsp">所有商品</a></li>
+                            <li><a href="#">上衣類</a></li>
+                            <li><a href="bottom.jsp">下身類</a></li>
+                            <li><a href="acc.jsp">配件類</a></li>
+                        </ul>
+                    </li>
+                    <li class="name"><a href="contact.jsp">聯絡我們</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="r">
+            <div class="iconall">
+                <a href="register.jsp"><img src="../assets/image/person.png" class="icon"></a>
+                <a href="shopping.jsp"><img src="../assets/image/car.png" class="icon"></a>
+                <!--<a href="#"><img src="../assets/image/list.png" class="icon"></a>-->
+                <a href="#"><img src="../assets/image/serach.png" class="icon"></a>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="title1">
+        <div class="icon1">
+            <img src="../assets/image/clothes to u.PNG" class="img">
+        </div>
+        <div class="text">
+            <p>關於我們</p>
+            <p>About us</p>
+        </div>
+    </div>
+
+    <div class="body2">
+        <div class="container">
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us1.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>前端-馬翊瑄</h3>
+                    <br>
+                    <p>這次的期末專案讓我對於寫程式有很大的動力也覺得很有趣，
+                        以前學習的都只是程式的基礎，比較枯燥乏味，而這次學習寫網頁前端，
+                        讓我知道自己還有很多地方不足，而且還有很多空間可以進步，這次專案合作與組員相處的也很融洽！</p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://www.instagram.com/bbyyyyy04_/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100009509163892">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us2.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>前端-許齡尹</h3>
+                    <br>
+                    <p>這次的期末專案讓我學到很多，期中的時候對於寫程式理解的比較淺，
+                        到了期末才發現自己有很多的不足，很多東西透過自學也學到很多，
+                        而這次跟乙班的合作也很順利，大家在溝通上也很有效率，讓整個專案進行的很順利。
+                    </p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://www.instagram.com/yin_916/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="https://www.facebook.com/hsu.nana.395">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us3.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>前端-彭柏洋</h3>
+                    <br>
+                    <p>感謝這次作業給我們機會測試自己在課堂中所學的能力，我才知道自己平時再複習時還有許多地方漏掉了，另外我也知道了以後在外工作時，除了自身的進度外，也要和其他人溝通，才能保持整體作業的流暢</p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://instagram.com/yuong_2004/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100005478887517" target="_blank">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="body2">
+        <div class="container">
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us4.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>後端-簡欣卉</h3>
+                    <br>
+                    <p>這學期分配到的是後端，我的程式語言說不上好，在寫專題的過程中組員之間互相學習以及努力，讓我在許多方面有了很大的進步，也讓我知道我仍須努力，同時也很感謝我的組員們對我的包容以及幫助。
+                        很高興這次能與甲班的同學合作，很慶幸能遇到這麼好的隊友，有大家的努力才能產出這一次的專題。
+                        謝謝各位的幫助以及配合。</p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://www.instagram.com/lilian._.034/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100013694890983" target="_blank">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us5.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>後端-方子柔</h3>
+                    <br>
+                    <p>因為java不太好，這學期寫後端比較吃力，個人作業、考試方面，要花比較多心力時間，相較於個人，小組專題有組員
+                        一起努力，互相督促，一起寫程式討論的過程，也讓我找回一開始想選擇資管系的熱情。
+                        與甲班合作，遇到了很好的隊友，彼此互相學習，溝通的過程很有效率，謝謝他們的配合及幫助。</p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://www.instagram.com/fyuan.13/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100002480428145" target="_blank">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="img1"><img src="../assets/image/us6.jpg" alt="" class="us"></div>
+                <div class="caption">
+                    <h3>後端-彭厚勛</h3>
+                    <br>
+                    <p>這學期學習寫後端由於java學的不是很好 導致很多東西都得靠其他組員一起幫忙才能寫出來，比起靠自己學習，透過組員的互相幫忙讓我這堂課的學習有比較明顯的幫我效果比較好。
+                        這次兩個班一起合作報告，幸好能遇到很棒的隊友，讓我們的溝通非常有效率
+                        謝謝大家的幫助</p>
+                    <br>
+                    <div class="intro">
+                        <a href="https://www.instagram.com/xun_.726/" target="_blank">
+                            <img src="../assets/image/ig.png" class="intro_icon">
+                        </a>
+                        <a href="#">
+                            <img src="../assets/image/fb.png" class="intro_icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="last_title">
+            <p>Clothes to U</p>
+        </div>
+        <hr>
+        <div class="last">
+            <a href="us.jsp">關於我們</a>
+            <a href="all.jsp">所有商品</a>
+            <a href="contact.jsp">聯絡我們</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

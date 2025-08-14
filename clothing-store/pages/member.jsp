@@ -1,0 +1,310 @@
+<%@page contentType="text/html" %>
+<%@page pageEncoding="utf-8" %>
+<%@ page import="java.sql.*" %>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes to u</title>
+    <link rel="stylesheet" href="../assets/css/member.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+    <link rel="icon" href="../assets/image/icon.PNG" type="icon">
+</head>
+
+<body>
+  
+    <%@include file="./header.jsp" %>
+
+    <hr>
+
+    <div class="title1">
+        <div class="icon1">
+            <img src="../assets/image/vip.png" class="img">
+        </div>
+        <div class="text">
+            <p>會員資訊</p>
+            <p>Member Information</p>
+        </div>
+    </div>
+    <div class="tab_css">
+
+        <input id="tab1" type="radio" name="tab" checked="checked">
+        <label for="tab1">會員資訊</label>
+        <div class="tab_content">
+            <div class="mem_title">
+                <p>個人資訊</p>
+                <p>帳號密碼</p>
+            </div>
+            <div class="mem_inform">
+                <div class="mem_inform1">
+                    <p>會員姓名:<input type="text" value="秋貫摺衣服" /> </p>
+                    <p>會員生日:<input type="text" value="2003/08/02" /></p>
+                    <p>會員電話:<input type="text" value="0973169351" /></p>
+                    <p>電子郵件:<input type="text" value="clothestou@gmail.com" /></p>
+                    <p>聯絡地址:<input type="text" value="桃園市中壢區中北路200號" /></p>
+                </div>
+                <div class="mem_inform2">
+                    <p>帳號:<input type="text" value="Clothestou" /></p>
+                    <p>密碼:<input type="password" value="AAAAAAAA" /></p>
+                    <p>更改密碼:<input type="password" value="AAAAAAAA" /></p>
+                </div>
+            </div>
+            <br>
+            <div class="button">
+                <button class="btn">更新資料</button>
+            </div>
+        </div>
+
+        <input id="tab2" type="radio" name="tab">
+        <label for="tab2">訂單資訊</label>
+        <div class="tab_content">
+            <div class="tab_dd">
+                <div class="tab_title">
+                    <div class="ddid">
+                        <p>訂單編號:MYX11144109</p>
+                    </div>
+                    <div class="state">
+                        <p>狀態:已完成</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/acc1-1.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>Pleasure毛帽</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$250 x 2</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$500</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/top1.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>慵懶日常條紋毛衣</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$450 x 2</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$900</p>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="total">
+                    <p>總金額 : $1400</p>
+                </div>
+            </div>
+            <br>
+            <div class="tab_dd">
+                <div class="tab_title">
+                    <div class="ddid">
+                        <p>訂單編號:HLY11144112</p>
+                    </div>
+                    <div class="state">
+                        <p>狀態:已取消</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/top2.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>短版緊身上衣</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$300 x 1</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$300</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/top4.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>水貂毛外套</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$700 x 1</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$700</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/bottom1.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>挺版百褶短裙</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$390 x 1</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$390</p>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="total">
+                    <p>總金額 : $1390</p>
+                </div>
+            </div>
+            <br>
+            <div class="tab_dd">
+                <div class="tab_title">
+                    <div class="ddid">
+                        <p>訂單編號:PBY11144159</p>
+                    </div>
+                    <div class="state">
+                        <p>狀態:待出貨</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/acc3-1.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>羊羔毛漁夫帽</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$400 x 1</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$400</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab_items">
+                    <div class="tab_img">
+                        <img src="../assets/image/top3.jpg" class="buy">
+                    </div>
+                    <div class="tab_name">
+                        <div class="tab_name1">
+                            <p>燕麥拿鐵捲捲毛衣</p>
+                        </div>
+                        <div class="tab_name2">
+                            <p>$550 x 1</p>
+                        </div>
+                        <div class="tab_name3">
+                            <p>$550</p>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="total">
+                    <p>總金額 : $950</p>
+                </div>
+            </div>
+        </div>
+
+        <input id="tab3" type="radio" name="tab">
+        <label for="tab3">歷史評論</label>
+        <div class="tab_content">
+            <div class="his_title">
+                <p>秋貫摺衣服</p>
+            </div>
+            <hr>
+            <div class="his_name">
+                <p>商品圖</p>
+                <p>評論內容</p>
+                <p>評分星等</p>
+                <p>評論日期</p>
+            </div>
+            <hr>
+            <div class="tab_items">
+                <div class="tab_img1">
+                    <img src="../assets/image/acc1-1.jpg" class="buy">
+                </div>
+                <div class="tab_name">
+                    <div class="tab_name4">
+                        <p>很好搭配衣服~好喜歡</p>
+                    </div>
+                    <div class="tab_name5">
+                        <p>★★★★★5/5</p>
+                    </div>
+                    <div class="tab_name6">
+                        <p>2023/11/03</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab_items">
+                <div class="tab_img1">
+                    <img src="../assets/image/top2.jpg" class="buy">
+                </div>
+                <div class="tab_name">
+                    <div class="tab_name4">
+                        <p>價格合理，尺寸剛好，但出貨慢</p>
+                    </div>
+                    <div class="tab_name5">
+                        <p>★★★☆☆4/5</p>
+                    </div>
+                    <div class="tab_name6">
+                        <p>2023/12/05</p>
+                    </div>
+                </div>
+            </div>
+            <div class="tab_items">
+                <div class="tab_img1">
+                    <img src="../assets/image/top1.jpg" class="buy">
+                </div>
+                <div class="tab_name">
+                    <div class="tab_name4">
+                        <p>材質舒適</p>
+                    </div>
+                    <div class="tab_name5">
+                        <p>★★★★☆4/5</p>
+                    </div>
+                    <div class="tab_name6">
+                        <p>2023/12/10</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <footer>
+        <div class="last_title">
+            <p>Clothes to U</p>
+        </div>
+        <hr>
+        <div class="last">
+            <a href="us.jsp">關於我們</a>
+            <a href="all.jsp">所有商品</a>
+            <a href="contact.jsp">聯絡我們</a>
+        </div>
+    </footer>
+
+
+    <script src="../assets/js/member.js"></script>
+</body>
+
+</html>

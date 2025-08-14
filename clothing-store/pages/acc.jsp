@@ -1,0 +1,121 @@
+<%@page contentType="text/html" %>
+<%@page pageEncoding="utf-8" %>
+<%@ page import="java.sql.*" %>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes to u</title>
+    <link rel="stylesheet" href="../assets/css/acc.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+    <link rel="icon" href="../assets/image/icon.PNG" type="icon">
+
+</head>
+
+<body>
+    <div class="run">
+        <marquee direction="left" height="30" scrollamount="10">Clothes to U - make clothes to close to you</marquee>
+    </div>
+    <div class="list">
+        <div class="l">
+            <div class="ctu">
+                <a href="index.jsp"><img src="../assets/image/clothes to u.PNG"></a>
+            </div>
+            <div class="nav-title">
+                <!-- 加上連結 -->
+                <ul class="nav-name">
+                    <li class="name"><a href="us.jsp">關於我們</a></li>
+                    <li class="name"><a href="member.jsp">會員資訊</a>
+                    </li>
+                    <li class="name"><a href="#">所有商品</a>
+                        <ul class="subname">
+                            <li><a href="all.jsp">所有商品</a></li>
+                            <li><a href="tops.jsp">上衣類</a></li>
+                            <li><a href="bottom.jsp">下身類</a></li>
+                            <li><a href="acc.jsp">配件類</a></li>
+                        </ul>
+                    </li>
+                    <li class="name"><a href="contact.jsp">聯絡我們</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="r">
+            <div class="iconall">
+                <a href="register.jsp"><img src="../assets/image/person.png" class="icon"></a>
+                <a href="shopping.jsp"><img src="../assets/image/car.png" class="icon"></a>
+                <!--<a href="#"><img src="../assets/image/list.png" class="icon"></a>-->
+                <a href="#"><img src="../assets/image/serach.png" class="icon"></a>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+    <br>
+
+    <div class="title1">
+        <div class="icon1">
+            <img src="../assets/image/acc.png" class="img">
+        </div>
+        <div class="text">
+            <p>配件類</p>
+            <p>Accessories</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <div class="photo1">
+            <a href="acc1.jsp"><img src="../assets/image/acc1-1.jpg" class="p"></a>
+            <p>Pleasure毛帽</p>
+            <p>$250</p>
+        </div>
+        <div class="photo2">
+            <a href="#"><img src="../assets/image/acc2-1.jpg" class="p"></a>
+            <p>秋冬柔暖素面圍巾</p>
+            <p>$350</p>
+        </div>
+        <div class="photo3">
+            <a href="#"><img src="../assets/image/acc3-1.jpg" class="p"></a>
+            <p>羊羔毛漁夫帽</p>
+            <p>$400</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <div class="photo1">
+            <a href="#">
+                <img src="../assets/image/acc4-1.jpg" class="p">
+            </a>
+            <p>小雛菊耳環</p>
+            <p>$150</p>
+        </div>
+        <div class="photo2">
+            <a href="#"><img src="../assets/image/acc5-1.jpg" class="p"></a>
+            <p>絕美純銀戒指(三件套)</p>
+            <p>$250</p>
+        </div>
+        <div class="photo3">
+            <a href="#"><img src="../assets/image/acc6-2.jpg" class="p"></a>
+            <p>氣質愛心項鍊</p>
+            <p>$200</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="last_title">
+            <p>Clothes to U</p>
+        </div>
+        <hr>
+        <div class="last">
+            <a href="us.jsp">關於我們</a>
+            <a href="all.jsp">所有商品</a>
+            <a href="contact.jsp">聯絡我們</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
